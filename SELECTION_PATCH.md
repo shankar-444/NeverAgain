@@ -1,0 +1,6 @@
+# NeverAgain selection update (scope-v2)
+Stop the running server with Ctrl+C then Y. Extract this archive into the existing NeverAgain directory (the one containing start.bat) and replace the two matching source files. Restart with start.bat. Existing .env, virtualenv, SQLite data, reviews and benchmarks are unchanged.
+
+What changed: recalled verified incident IDs are checked against the function modified in the trusted synthetic Git diff. A single exact-scoped match needs no Groq request. Explicit out-of-scope changes remain unverified. Multiple/ambiguous matches can use Groq. Failed ranking cannot cause all unrelated recalled tests to execute; errors and selection paths are exported. Hindsight recall remains live for every memory-guided cloud case. This optimization assumes the controlled fixture's first incident alias is the actual function name; it does not infer cross-function dependencies or guarantee real-world coverage. Full suite remains required.
+
+10 local functional tests passed (mock cloud responses for cloud paths). Actual performance and cloud behavior are pending local live comparison. Existing benchmark remains valid for the previous version, but not a result for this update.

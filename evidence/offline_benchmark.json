@@ -1,0 +1,1120 @@
+{
+  "id": "8a3fdd12c3f2",
+  "created": "2026-12-17T06:59:34+00:00",
+  "live": false,
+  "rows": [
+    {
+      "case": "coupon-return",
+      "kind": "known",
+      "expected_test": "test_duplicate_coupon",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 53.5,
+          "test_ms": 51.7,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "fail"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "regression",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 46.0,
+          "test_ms": 44.1,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "fail"
+            }
+          ]
+        },
+        "memory": {
+          "status": "regression",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 50.3,
+          "test_ms": 48.3,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "fail"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "coupon-append",
+      "kind": "known",
+      "expected_test": "test_duplicate_coupon",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 46.2,
+          "test_ms": 44.4,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "fail"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "unverified",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 2.3,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        },
+        "memory": {
+          "status": "regression",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 46.0,
+          "test_ms": 44.2,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "fail"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "shipping-boundary",
+      "kind": "known",
+      "expected_test": "test_shipping_boundary",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 43.2,
+          "test_ms": 41.1,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "fail"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "covered_pass",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 52.2,
+          "test_ms": 49.9,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            }
+          ]
+        },
+        "memory": {
+          "status": "regression",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 46.4,
+          "test_ms": 44.3,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_shipping_boundary",
+              "status": "fail"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "refund-cap",
+      "kind": "known",
+      "expected_test": "test_over_refund",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 45.2,
+          "test_ms": 43.4,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "fail"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "covered_pass",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 45.7,
+          "test_ms": 43.4,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            }
+          ]
+        },
+        "memory": {
+          "status": "regression",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 48.2,
+          "test_ms": 46.3,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_over_refund",
+              "status": "fail"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "coupon-safe",
+      "kind": "safe",
+      "expected_test": null,
+      "runs": {
+        "full": {
+          "status": "covered_pass",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 66.0,
+          "test_ms": 64.1,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "unverified",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 2.3,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        },
+        "memory": {
+          "status": "covered_pass",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 45.8,
+          "test_ms": 43.8,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "shipping-safe",
+      "kind": "safe",
+      "expected_test": null,
+      "runs": {
+        "full": {
+          "status": "covered_pass",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 53.1,
+          "test_ms": 51.3,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "covered_pass",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 70.1,
+          "test_ms": 68.0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            }
+          ]
+        },
+        "memory": {
+          "status": "covered_pass",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 49.2,
+          "test_ms": 47.2,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "refund-safe",
+      "kind": "safe",
+      "expected_test": null,
+      "runs": {
+        "full": {
+          "status": "covered_pass",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 45.7,
+          "test_ms": 43.8,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "covered_pass",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 49.8,
+          "test_ms": 47.9,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            }
+          ]
+        },
+        "memory": {
+          "status": "covered_pass",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 49.6,
+          "test_ms": 47.7,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "email-novel",
+      "kind": "novel",
+      "expected_test": "test_email_normalization",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 43.9,
+          "test_ms": 41.6,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "fail"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "unverified",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 1.9,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        },
+        "memory": {
+          "status": "unverified",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 1.8,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        }
+      }
+    },
+    {
+      "case": "tax-novel",
+      "kind": "novel",
+      "expected_test": "test_tax_rounding",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 54.4,
+          "test_ms": 52.2,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "fail"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "unverified",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 2.8,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        },
+        "memory": {
+          "status": "unverified",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 2.1,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        }
+      }
+    },
+    {
+      "case": "loyalty-first",
+      "kind": "learning",
+      "expected_test": "test_loyalty_rounding",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 77.0,
+          "test_ms": 75.0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "fail"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "covered_pass",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 45.6,
+          "test_ms": 43.3,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            }
+          ]
+        },
+        "memory": {
+          "status": "unverified",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 1.9,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        }
+      }
+    },
+    {
+      "case": "loyalty-heldout",
+      "kind": "learning",
+      "expected_test": "test_loyalty_rounding",
+      "runs": {
+        "full": {
+          "status": "regression",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 53.4,
+          "test_ms": 50.6,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "fail"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "covered_pass",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 42.5,
+          "test_ms": 40.6,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            }
+          ]
+        },
+        "memory": {
+          "status": "unverified",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 2.5,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        }
+      }
+    },
+    {
+      "case": "cart-safe",
+      "kind": "safe",
+      "expected_test": null,
+      "runs": {
+        "full": {
+          "status": "covered_pass",
+          "source": "full",
+          "degraded": false,
+          "wall_ms": 49.8,
+          "test_ms": 47.5,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": [
+            {
+              "test": "test_duplicate_coupon",
+              "status": "pass"
+            },
+            {
+              "test": "test_coupon_added",
+              "status": "pass"
+            },
+            {
+              "test": "test_shipping_boundary",
+              "status": "pass"
+            },
+            {
+              "test": "test_international_shipping",
+              "status": "pass"
+            },
+            {
+              "test": "test_over_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_valid_refund",
+              "status": "pass"
+            },
+            {
+              "test": "test_loyalty_rounding",
+              "status": "pass"
+            },
+            {
+              "test": "test_total_floor",
+              "status": "pass"
+            },
+            {
+              "test": "test_cart_count",
+              "status": "pass"
+            },
+            {
+              "test": "test_email_normalization",
+              "status": "pass"
+            },
+            {
+              "test": "test_tax_rounding",
+              "status": "pass"
+            }
+          ]
+        },
+        "keyword": {
+          "status": "unverified",
+          "source": "keyword",
+          "degraded": false,
+          "wall_ms": 1.8,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        },
+        "memory": {
+          "status": "unverified",
+          "source": "local registry",
+          "degraded": true,
+          "wall_ms": 1.9,
+          "test_ms": 0,
+          "cloud_calls": 0,
+          "usage": {},
+          "tests": []
+        }
+      }
+    }
+  ],
+  "summary": {
+    "full": {
+      "known_detected": 4,
+      "known_total": 4,
+      "all_detected": 8,
+      "all_total": 8,
+      "false_alerts": 0,
+      "safe_total": 4,
+      "misses": [],
+      "tests": 132,
+      "wall_ms": 631.4,
+      "errors": 0,
+      "degraded": 0,
+      "cloud_calls": 0
+    },
+    "keyword": {
+      "known_detected": 1,
+      "known_total": 4,
+      "all_detected": 1,
+      "all_total": 8,
+      "false_alerts": 0,
+      "safe_total": 4,
+      "misses": [
+        "coupon-append",
+        "shipping-boundary",
+        "refund-cap",
+        "email-novel",
+        "tax-novel",
+        "loyalty-first",
+        "loyalty-heldout"
+      ],
+      "tests": 7,
+      "wall_ms": 363.0,
+      "errors": 0,
+      "degraded": 0,
+      "cloud_calls": 0
+    },
+    "memory": {
+      "known_detected": 4,
+      "known_total": 4,
+      "all_detected": 4,
+      "all_total": 8,
+      "false_alerts": 0,
+      "safe_total": 4,
+      "misses": [
+        "email-novel",
+        "tax-novel",
+        "loyalty-first",
+        "loyalty-heldout"
+      ],
+      "tests": 7,
+      "wall_ms": 345.7,
+      "errors": 0,
+      "degraded": 12,
+      "cloud_calls": 0
+    }
+  },
+  "test_version": "026aa0e6d03434996404041d193b7fc61c715848c80b16589a1628b642ce7701",
+  "caveat": "Synthetic fixed 12-case set, one repeat. Four known regressions, four safe changes, two novel and two rewards changes. Offline registry matching is not Hindsight performance. Full suite remains required."
+}

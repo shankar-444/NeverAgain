@@ -1,0 +1,157 @@
+{
+  "before": {
+    "id": "17711a58d219",
+    "created": "2026-12-17T06:59:33+00:00",
+    "case_id": "loyalty-heldout",
+    "fixed": false,
+    "parent": null,
+    "strategy": "memory",
+    "source": "local registry",
+    "degraded": true,
+    "diff": "diff --git a/checkout.py b/checkout.py\nindex 653709a..d98458a 100644\n--- a/checkout.py\n+++ b/checkout.py\n@@ -18,7 +18,7 @@ def refund(amount, paid):\n     return paid - amount\n \n def loyalty(points, purchase):\n-    return points + purchase // 100\n+    return points + (purchase + 50) // 100\n \n def order_total(subtotal, discount):\n     return max(0, subtotal - discount)\n",
+    "candidate_hash": "76447e21880279ee392b465c32b6144f6a836602fdd47f526c071809ef621f63",
+    "test_version": "026aa0e6d03434996404041d193b7fc61c715848c80b16589a1628b642ce7701",
+    "incidents": [],
+    "facts": [],
+    "reason": "Offline alias matching against verified incident records; no Hindsight or Groq calls.",
+    "notes": [
+      "Offline mode: no semantic cloud recall."
+    ],
+    "tests": [],
+    "total_tests": 11,
+    "status": "unverified",
+    "runner": "not run",
+    "test_ms": 0,
+    "wall_ms": 3.5,
+    "cloud_calls": 0,
+    "usage": {}
+  },
+  "after": {
+    "id": "0bce6d26546e",
+    "created": "2026-12-17T06:59:33+00:00",
+    "case_id": "loyalty-heldout",
+    "fixed": false,
+    "parent": null,
+    "strategy": "memory",
+    "source": "local registry",
+    "degraded": true,
+    "diff": "diff --git a/checkout.py b/checkout.py\nindex 653709a..d98458a 100644\n--- a/checkout.py\n+++ b/checkout.py\n@@ -18,7 +18,7 @@ def refund(amount, paid):\n     return paid - amount\n \n def loyalty(points, purchase):\n-    return points + purchase // 100\n+    return points + (purchase + 50) // 100\n \n def order_total(subtotal, discount):\n     return max(0, subtotal - discount)\n",
+    "candidate_hash": "76447e21880279ee392b465c32b6144f6a836602fdd47f526c071809ef621f63",
+    "test_version": "026aa0e6d03434996404041d193b7fc61c715848c80b16589a1628b642ce7701",
+    "incidents": [
+      "BUG-004"
+    ],
+    "facts": [],
+    "reason": "Offline alias matching against verified incident records; no Hindsight or Groq calls.",
+    "notes": [
+      "Offline mode: no semantic cloud recall."
+    ],
+    "tests": [
+      {
+        "test": "test_loyalty_rounding",
+        "node": "test_checkout.py::CheckoutTests::test_loyalty_rounding",
+        "status": "fail",
+        "output": "test_loyalty_rounding (test_checkout.CheckoutTests.test_loyalty_rounding) ... FAIL\n\n======================================================================\nFAIL: test_loyalty_rounding (test_checkout.CheckoutTests.test_loyalty_rounding)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<fixture>/test_checkout.py\", line 27, in test_loyalty_rounding\n    self.assertEqual(c.loyalty(10, 199), 11)\nAssertionError: 12 != 11\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n",
+        "ms": null
+      }
+    ],
+    "total_tests": 11,
+    "status": "regression",
+    "runner": "unittest",
+    "test_ms": 41.2,
+    "wall_ms": 43.9,
+    "cloud_calls": 0,
+    "usage": {}
+  },
+  "regression": {
+    "id": "7ddc398412dd",
+    "created": "2026-12-17T06:59:33+00:00",
+    "case_id": "coupon-return",
+    "fixed": false,
+    "parent": null,
+    "strategy": "memory",
+    "source": "local registry",
+    "degraded": true,
+    "diff": "diff --git a/checkout.py b/checkout.py\nindex 653709a..beda916 100644\n--- a/checkout.py\n+++ b/checkout.py\n@@ -2,8 +2,6 @@\n \n def apply_coupon(cart, code):\n     codes = list(cart[\"coupons\"])\n-    if code in codes:\n-        raise ValueError(\"coupon already used\")\n     codes.append(code)\n     return {**cart, \"coupons\": codes}\n \n",
+    "candidate_hash": "458a7cd1347e737eb9258fcba1aa36084caba838bd828f4f7b1ea8f2878f9ad1",
+    "test_version": "026aa0e6d03434996404041d193b7fc61c715848c80b16589a1628b642ce7701",
+    "incidents": [
+      "BUG-001"
+    ],
+    "facts": [],
+    "reason": "Offline alias matching against verified incident records; no Hindsight or Groq calls.",
+    "notes": [
+      "Offline mode: no semantic cloud recall."
+    ],
+    "tests": [
+      {
+        "test": "test_duplicate_coupon",
+        "node": "test_checkout.py::CheckoutTests::test_duplicate_coupon",
+        "status": "fail",
+        "output": "test_duplicate_coupon (test_checkout.CheckoutTests.test_duplicate_coupon) ... FAIL\n\n======================================================================\nFAIL: test_duplicate_coupon (test_checkout.CheckoutTests.test_duplicate_coupon)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<fixture>/test_checkout.py\", line 7, in test_duplicate_coupon\n    with self.assertRaisesRegex(ValueError, \"coupon already used\"):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n",
+        "ms": null
+      }
+    ],
+    "total_tests": 11,
+    "status": "regression",
+    "runner": "unittest",
+    "test_ms": 40.4,
+    "wall_ms": 43.5,
+    "cloud_calls": 0,
+    "usage": {}
+  },
+  "fixed": {
+    "id": "af887e9c9ca2",
+    "created": "2026-12-17T06:59:33+00:00",
+    "case_id": "coupon-return",
+    "fixed": true,
+    "parent": "7ddc398412dd",
+    "strategy": "memory",
+    "source": "verified rerun",
+    "degraded": false,
+    "diff": "diff --git a/checkout.py b/checkout.py\nindex 653709a..beda916 100644\n--- a/checkout.py\n+++ b/checkout.py\n@@ -2,8 +2,6 @@\n \n def apply_coupon(cart, code):\n     codes = list(cart[\"coupons\"])\n-    if code in codes:\n-        raise ValueError(\"coupon already used\")\n     codes.append(code)\n     return {**cart, \"coupons\": codes}\n \n",
+    "candidate_hash": "4f80c5243e912577ccee5f9fceec0371312ccb2de5c1f7c055162f31a7eab26a",
+    "test_version": "026aa0e6d03434996404041d193b7fc61c715848c80b16589a1628b642ce7701",
+    "incidents": [
+      "BUG-001"
+    ],
+    "facts": [],
+    "reason": "Re-executing the exact checks from the previous review against corrected code.",
+    "notes": [],
+    "tests": [
+      {
+        "test": "test_duplicate_coupon",
+        "node": "test_checkout.py::CheckoutTests::test_duplicate_coupon",
+        "status": "pass",
+        "output": "test_duplicate_coupon (test_checkout.CheckoutTests.test_duplicate_coupon) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+        "ms": null
+      }
+    ],
+    "total_tests": 11,
+    "status": "covered_pass",
+    "runner": "unittest",
+    "test_ms": 42.9,
+    "wall_ms": 46.0,
+    "cloud_calls": 0,
+    "usage": {}
+  },
+  "feedback": [
+    {
+      "event": {
+        "id": "feedback-7ddc398412dd-BUG-001",
+        "incident": "BUG-001",
+        "reviewer": "Local acceptance test",
+        "created": "2026-12-17T06:59:33+00:00",
+        "failed_run": "7ddc398412dd",
+        "passed_run": "af887e9c9ca2",
+        "test": "test_duplicate_coupon",
+        "case_id": "coupon-return",
+        "description": "Developer confirmed this historical regression was reproduced and corrected."
+      },
+      "delivery": {
+        "state": "local_only"
+      }
+    }
+  ],
+  "note": "Offline local registry; not a live Hindsight result."
+}
