@@ -64,3 +64,7 @@ Security: localhost-only prototype; HTTP origin checks; no arbitrary/untrusted c
 
 ## Band AI and submission
 Band AI desktop is required by the event. Open the extracted repo in the Band room and use the existing Express/Codex workflow to perform the local integration check. See `BAND_HANDOFF.md`. The content guide requires each team member's public technical article (800–1500 words), LinkedIn post, and one public team video (2–5 min, 1080p), with Hindsight and Code.in links/tags as specified. Do not mention the hackathon in article or social post. Record live Hindsight calls and do not claim unmeasured results. Create a GitHub repository only after checking `.gitignore` and excluding `.env`, `.venv`, `data` and caches.
+
+## Hosted demo and optional AI explanation
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for the protected Render demo and Groq evidence explanations.

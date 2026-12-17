@@ -1,0 +1,21 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_ambiguous_scope_groq_failure_is_diagnostic (tests.test_app.EndToEnd.test_ambiguous_scope_groq_failure_is_diagnostic) ... ok
+test_benchmark_ground_truth (tests.test_app.EndToEnd.test_benchmark_ground_truth) ... ok
+test_broad_recall_is_filtered_across_all_cases (tests.test_app.EndToEnd.test_broad_recall_is_filtered_across_all_cases) ... ok
+test_cloud_failure_is_degraded (tests.test_app.EndToEnd.test_cloud_failure_is_degraded) ... ok
+test_hindsight_mapping_path_with_mock (tests.test_app.EndToEnd.test_hindsight_mapping_path_with_mock) ... ok
+test_learning_and_unverified (tests.test_app.EndToEnd.test_learning_and_unverified) ... ok
+test_real_fail_fix_and_feedback (tests.test_app.EndToEnd.test_real_fail_fix_and_feedback) ... ok
+test_safe_and_novel (tests.test_app.EndToEnd.test_safe_and_novel) ... ok
+test_scoped_recall_miss_is_explicit (tests.test_app.EndToEnd.test_scoped_recall_miss_is_explicit) ... ok
+test_unsafe_inputs (tests.test_app.EndToEnd.test_unsafe_inputs) ... ok
+test_analysis_evidence_cached (tests.test_hosted.HostedTests.test_analysis_evidence_cached) ... ok
+test_fail_closed_and_bad_host (tests.test_hosted.HostedTests.test_fail_closed_and_bad_host) ... ok
+test_model_failure_does_not_change_verdict (tests.test_hosted.HostedTests.test_model_failure_does_not_change_verdict) ... ok
+test_password_and_origin (tests.test_hosted.HostedTests.test_password_and_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.587s
+
+OK
